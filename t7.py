@@ -1,0 +1,12 @@
+import threading
+
+def factorial():
+    n = 5
+    fact = 1
+    for i in range(1, n+1):
+        fact *= i
+    print("Factorial:", fact)
+
+t1 = threading.Thread(target=factorial)
+t1.start()
+t1.join()
